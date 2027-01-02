@@ -2,7 +2,7 @@
 
 Autonomous lightweight developer string, hash, and JSON helper #788.
 
-- **Live App:** https://arnabdas789.github.io{next.slug}/
+- **Live App:** https://arnabdas789.github.io/arnabx-micro-util-788/
 - **All Tools Hub:** https://arnabdas789.github.io **Author:** [@arnabdas789](https://github.com)
 
 ---
